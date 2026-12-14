@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="button-container">
+                <ul>
+                    <li><a href="main.html">Home</a></li>
+                    <li><a class="active" href="timeline.html">Timeline</a></li>
+                    <li><a href="today.html">Singapore Today</a></li>
+                </ul>   
+            </div>
+        </nav>
+    </header>
+
+    <div id="content">
+        <div class="timeline-heading">
+            <h1>Interactive Timeline</h1>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <a href="#section1" class="timeline-date">
+                        {{yearOne}}
+                    </a>
+                    <div class="timeline-content">{{headerOne}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section2" class="timeline-date">
+                        {{yearTwo}}
+                    </a>
+                    <div class="timeline-content">{{headerTwo}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section3" class="timeline-date">
+                        {{yearThree}}
+                    </a>
+                    <div class="timeline-content">{{headerThree}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section4" class="timeline-date">
+                        {{yearFour}}
+                    </a>
+                    <div class="timeline-content">{{headerFour}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section5" class="timeline-date">
+                        {{yearFive}}
+                    </a>
+                    <div class="timeline-content">{{headerFive}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section6" class="timeline-date">
+                        {{yearSix}}
+                    </a>
+                    <div class="timeline-content">{{headerSix}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section7" class="timeline-date">
+                        {{yearSeven}}
+                    </a>
+                    <div class="timeline-content">{{headerSeven}}</div>
+                </div>
+                <div class="timeline-item">
+                    <a href="#section8" class="timeline-date">
+                        {{yearEight}}
+                    </a>
+                    <div class="timeline-content">{{headerEight}}</div>
+                </div>
+            </div>
+
+            <div class="timeline-text-content">
+                <section class="section" id="section1">
+                    <h2>{{yearOne}} - {{headerOne}}</h2>
+                    <p>{{paragraphOne}}</p>
+                </section>
+                <section class="section" id="section2">
+                    <h2>{{yearTwo}} - {{headerTwo}}</h2>
+                    <p>{{paragraphTwo}}</p>
+                </section>
+                <section class="section" id="section3">
+                    <h2>{{yearThree}} - {{headerThree}}</h2>
+                    <p>{{paragraphThree}}</p>
+                </section>
+                <section class="section" id="section4">
+                    <h2>{{yearFour}} - {{headerFour}}</h2>
+                    <p>{{paragraphFour}}</p>
+                </section>
+                <section class="section" id="section5">
+                    <h2>{{yearFive}} - {{headerFive}}</h2>
+                    <p>{{paragraphFive}}</p>
+                </section>
+                <section class="section" id="section6">
+                    <h2>{{yearSix}} - {{headerSix}}</h2>
+                    <p>{{paragraphSix}}</p>
+                </section>
+                <section class="section" id="section7">
+                    <h2>{{yearSeven}} - {{headerSeven}}</h2>
+                    <p>{{paragraphSeven}}</p>
+                </section>
+                <section class="section" id="section8">
+                    <h2>{{yearEight}} - {{headerEight}}</h2>
+                    <p>{{paragraphEight}}</p>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-button">
+            <a href="resources.html">Resources</a>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
